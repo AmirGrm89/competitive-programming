@@ -21,9 +21,7 @@ If `i` soldiers have already been selected, choosing the soldier at position `j`
 The transition is:
 
 \[
-dp[i+1][p+j-i-1]
-=
-\min(dp[i+1][p+j-i-1], dp[i][p]+a_j)
+dp[i+1][p+j-i-1] = \min(dp[i+1][p+j-i-1],\ dp[i][p]+a_j)
 \]
 
 The number of selected soldiers is processed in descending order to ensure that each soldier is considered at most once.
@@ -42,8 +40,8 @@ Finally, the answer is the minimum value among all states that select exactly `k
 
 Let `n` be the number of soldiers, `k` the required number of selected soldiers, and `S` the maximum considered swap count.
 
-- **Time Complexity:** `O(n * k * S)`
-- **Space Complexity:** `O(n * S)`
+- **Time Complexity:** \(O(n \cdot k \cdot S)\)
+- **Space Complexity:** \(O(n \cdot S)\)
 
 ## Source
 
